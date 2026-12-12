@@ -1,11 +1,11 @@
 [
   {
     "iconUrl": "https://aniyan.to/favicon.ico",
-    "jarFileSize": 63315,
-    "fileHash": "sha256-3a0e082aa1dc2efae616cf514e55eab4eead7b5042ce9f80cf63afc51f1a5444",
+    "jarFileSize": 80049,
+    "fileHash": "sha256-599f122112f377449fec27f191a9ab2a6c3937325dfc7ee5da1c1c9a88a8e7c3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sanker1234/Aniyan-Cloudstream-Repo",
-    "fileSize": 15912,
+    "fileSize": 19242,
     "status": 3,
     "authors": [
       "Ajay"
@@ -13,12 +13,12 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "AniyanProvider",
-    "jarUrl": "https://raw.githubusercontent.com/sanker1234/Aniyan-Cloudstream-Repo/main/AniyanProvider.jar",
+    "jarUrl": "https://raw.githubusercontent.com/sanker1234/Aniyan-Cloudstream-Repo/test-v4/AniyanProvider.jar",
     "description": "Watch anime on Aniyan",
-    "url": "https://raw.githubusercontent.com/sanker1234/Aniyan-Cloudstream-Repo/main/AniyanProvider.cs3",
+    "url": "https://raw.githubusercontent.com/sanker1234/Aniyan-Cloudstream-Repo/test-v4/AniyanProvider.cs3",
     "name": "Aniyan",
-    "jarHash": "sha256-6be71c3d6e8c538782dbf5e9d54c423509a63364251f7757c4b625a7e106dd3a"
+    "jarHash": "sha256-96b1badc5d17f569ca77f542d9616bd0be5073c0809968ab7a7ddae97fc3442f"
   }
 ]
